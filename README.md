@@ -19,7 +19,7 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ### 1) Matemática Pré-Universitária
 
-| Etapa | Disciplina / Aulas em Vídeo | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
+| Etapa | Disciplina | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 0 | Aritmética | - | [📄 Acessar Matéria](./00-pre-universitario/matematica/01-aritmetica.md) | `Pendente` |
 | 0 | Pré-Álgebra | Aritmética | [📄 Acessar Matéria](./00-pre-universitario/matematica/02-pre-algebra.md) | `Pendente` |
@@ -31,7 +31,7 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ### 2) Física Pré-Universitária
 
-| Etapa | Disciplina / Aulas em Vídeo | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
+| Etapa | Disciplina| Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 0 | Mecânica | Álgebra 1, Trigonometria | [📄 Acessar Matéria](./00-pre-universitario/fisica/01-mecanica.md) | `Pendente` |
 | 0 | Eletricidade e Magnetismo | Mecânica, Álgebra 2 | [📄 Acessar Matéria](./00-pre-universitario/fisica/02-eletricidade-magnetismo.md) | `Pendente` |
@@ -42,7 +42,7 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ### 1ª Etapa
 
-| Etapa | Disciplina / Aulas em Vídeo | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
+| Etapa | Disciplina| Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Introdução à Ciência da Computação | Ciência Pré-Universitária | [📄 Acessar Matéria](./01-ciclo-basico/etapa-1/01-introducao-cc/README.md) | `Pendente` |
 | 1 | Linguagens de Programação | Introdução à Ciência da Computação | [📄 Acessar Matéria](./01-ciclo-basico/etapa-1/02-linguagens-programacao/README.md) | `Pendente` |
@@ -53,7 +53,7 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ### 2ª Etapa
 
-| Etapa | Disciplina / Aulas em Vídeo | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
+| Etapa | Disciplina | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 2 | Estruturas de Dados | Linguagens de Programação, Matemática Discreta | [📄 Acessar Matéria](./01-ciclo-basico/etapa-2/01-estruturas-dados/README.md) | `Pendente` |
 | 2 | Laboratório de Programação Orientada a Objetos | Estruturas de Dados | [📄 Acessar Matéria](./01-ciclo-basico/etapa-2/02-lab-poo/README.md) | `Pendente` |
@@ -69,7 +69,7 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ### 3ª Etapa
 
-| Etapa | Disciplina / Aulas em Vídeo | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
+| Etapa | Disciplina | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 3 | Arquitetura de Computadores | Circuitos Digitais | [📄 Acessar Matéria](./02-ciclo-intermediario/etapa-3/01-arquitetura-computadores/README.md) | `Pendente` |
 | 3 | Programação Funcional em Haskell | Linguagens de Programação, Matemática Discreta | [📄 Acessar Matéria](./02-ciclo-intermediario/etapa-3/02-programacao-funcional-haskell/README.md) | `Pendente` |
@@ -89,7 +89,7 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ### 5ª Etapa
 
-| Etapa | Disciplina / Aulas em Vídeo | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
+| Etapa | Disciplina  | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 5 | Linguagens Formais e Autômatos | Matemática Discreta | [📄 Acessar Matéria](./02-ciclo-intermediario/etapa-5/01-linguagens-formais-automatos/README.md) | `Pendente` |
 | 5 | Teoria da Computação | Linguagens Formais e Autômatos | [📄 Acessar Matéria](./02-ciclo-intermediario/etapa-5/02-teoria-computacao/README.md) | `Pendente` |
@@ -99,7 +99,7 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ### 6ª Etapa
 
-| Etapa | Disciplina / Aulas em Vídeo | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
+| Etapa | Disciplina | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 6 | Compiladores | Linguagens Formais, Arquitetura, Prog. Funcional | [📄 Acessar Matéria](./02-ciclo-intermediario/etapa-6/01-compiladores/README.md) | `Pendente` |
 | 6 | Sistemas Distribuídos | Sistemas Operacionais, Redes de Computadores | [📄 Acessar Matéria](./02-ciclo-intermediario/etapa-6/02-sistemas-distribuidos/README.md) | `Pendente` |
@@ -113,7 +113,7 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ### 7ª e 8ª Etapas
 
-| Etapa | Disciplina / Aulas em Vídeo | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
+| Etapa | Disciplina  | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 7-8 | Programação Avançada | Compiladores, Análise de Algoritmos | [📄 Acessar Matéria](./03-ciclo-avancado/01-programacao-avancada/README.md) | `Pendente` |
 | 7-8 | Sistemas Avançados | Sistemas Distribuídos | [📄 Acessar Matéria](./03-ciclo-avancado/02-sistemas-avancados/README.md) | `Pendente` |
