@@ -12,7 +12,6 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 ---
 
 
-![alt text](<imagem curriculo autodidata.jpeg>)
 
 
 ## 0 - Ciência Pré-Universitária
