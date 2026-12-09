@@ -2,18 +2,6 @@
 
 Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos currículos do MIT, OSSU e Universidade Livre), voltada para o estudo linear (uma disciplina por vez). Cada disciplina possui seu próprio arquivo Markdown interno onde ficam centralizadas as **leituras recomendadas, exercícios, provas e projetos**.
 
-## 📊 Legenda de Acompanhamento
-
-* **Disciplina / Aulas em Vídeo:** Nome da matéria e link para o curso/playlist principal.
-* **Pré-requisitos:** Disciplinas anteriores necessárias para cursar a matéria.
-* **Página da Matéria (Docs):** Link para o Markdown individual da disciplina (`README.md` na pasta correspondente) contendo leituras, listas de exercícios, provas e projetos.
-* **Resultado Final:** Nota final consolidada ou status (`Aprovado`, `Em andamento`, `Pendente`).
-
----
-
-
-
-
 ## 0 - Ciência Pré-Universitária
 
 ### 1) Matemática Pré-Universitária
