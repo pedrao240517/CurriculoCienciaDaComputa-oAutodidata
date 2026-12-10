@@ -4,7 +4,7 @@
 - **Etapa:** Base / Etapa 1
 - **Pré-requisitos:** Noção inicial de contagem e quantidades
 - **Referência Oficial:** [Aritmética — Khan Academy](https://pt.khanacademy.org/math/arithmetic)
-- **Status:** ⬜ Não iniciada | 🟨 Em andamento | ✅ Concluída
+- **Status:** ⬜ Não iniciada 
 - **Nota / Resultado Final:** `-`
 
 ---
