@@ -3,7 +3,7 @@
 - **Ciclo:** Fundamentos de Física e Modelagem Científica
 - **Etapa:** Base / Transição para Aplicações, Hardware e Simulação
 - **Pré-requisitos:** Álgebra, Trigonometria, Geometria Analítica/Vetores, Mecânica e noções de Cálculo Diferencial e Integral
-- **Referência Oficial:** [Eletromagnetismo I — Uai Física (YouTube)](http://www.youtube.com/playlist?list=PLptGVz3Mchw45lIXhAcmP13FVifr6h7VS) | [Curso Básico de Eletricidade e Magnetismo para Graduandos — Desbravando a Física (YouTube)](http://www.youtube.com/playlist?list=PLJohANrDYT7mAmM4imuTqApCR8AqRYtMv) | [ELETROMAGNETISMO — Professor Boaro (YouTube)](http://www.youtube.com/playlist?list=PLzjR7HXQnrcd0_HOcaVJ5BNRdoIBy9A36)
+- **Referência Oficial:** [Curso Básico de Eletricidade e Magnetismo para Graduandos — Desbravando a Física (YouTube)](http://www.youtube.com/playlist?list=PLJohANrDYT7mAmM4imuTqApCR8AqRYtMv) 
 - **Status:** ⬜ Não iniciada 
 - **Nota / Resultado Final:** `-`
 
