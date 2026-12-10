@@ -3,7 +3,7 @@
 - **Ciclo:** Fundamentos Matemáticos — Preparação para o Cálculo Diferencial e Integral
 - **Etapa:** Base / Transição para o Cálculo
 - **Pré-requisitos:** Aritmética, Pré-Álgebra, Álgebra, Álgebra II, Geometria e Trigonometria
-- **Referência Oficial:** [Curso Pré-Cálculo — Matemática Rio com Prof. Rafael Procopio (YouTube)](http://www.youtube.com/playlist?list=PL83s8LGM84J62ahewE-sVGbnJdOqGp8lJ) | [CÁLCULO I - Limite, Derivada e Integral - Curso Completo — Prof. Rafael Procopio (YouTube)](http://www.youtube.com/playlist?list=PL83s8LGM84J7Xgfq4t-IEHcg3fGSZkS9H)
+- **Referência Oficial:** [Curso Pré-Cálculo — Matemática Rio com Prof. Rafael Procopio (YouTube)](http://www.youtube.com/playlist?list=PL83s8LGM84J62ahewE-sVGbnJdOqGp8lJ) |
 - **Status:** ⬜ Não iniciada 
 - **Nota / Resultado Final:** `-`
 
@@ -23,7 +23,6 @@ Consolidar a base algébrica, geométrica, trigonométrica e analítica indispen
 
 ## 📚 Leituras & Aulas Recomendadas
 - [ ] **Curso de Pré-Cálculo:** [Curso Pré-Cálculo — Matemática Rio com Prof. Rafael Procopio](http://www.youtube.com/playlist?list=PL83s8LGM84J62ahewE-sVGbnJdOqGp8lJ)
-- [ ] **Transição para Limites e Cálculo I:** [CÁLCULO I - Limite, Derivada e Integral - Curso Completo — Prof. Rafael Procopio](http://www.youtube.com/playlist?list=PL83s8LGM84J7Xgfq4t-IEHcg3fGSZkS9H) e [LIMITES - Cálculo 1 — O Estudante](http://www.youtube.com/playlist?list=PL-dqG3bYx8JnoDA_4N-aov_tjaTch3_nJ)
 - [ ] **Leitura Complementar:** *Precalculus* — Jay Abramson *(OpenStax)* / *Cálculo — Vol. 1* (capítulos introdutórios de funções e modelos) — James Stewart
 
 ---
