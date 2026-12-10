@@ -133,3 +133,11 @@ Escolha uma ou mais trilhas abaixo para desenvolver projetos de aprofundamento e
 | Etapa | Trabalho | Pré-requisitos | Página do TCC (Docs) | Resultado Final |
 | :--- | :--- | :--- | :--- | :--- |
 | 10 | **Projeto Final (TCC do Curso)** | Metodologia da Pesquisa + Trilha Escolhida | [📄 Acessar TCC](./04-projeto-final/tcc/README.md) | `Pendente` |
+
+---------------------------------------
+## Cursos Interresantes a ser feito
+
+| Área / Curso | O que você aprende | Por que vale a pena na Computação | Foco / Tipo |
+| :--- | :--- | :--- | :--- |
+| **[O semestre que falta na sua formação em Ciência da Computação](https://missing.csail.mit.edu/)** |As graduações em Ciência da Computação costumam focar em teoria avançada (algoritmos, sistemas operacionais, inteligência artificial), mas geralmente permitem que os alunos aprendam sozinhos a usar o ambiente de desenvolvimento. Esse curso preenche exatamente essa lacuna. |  domínio prático das ferramentas essenciais do dia a dia de quem programa| Teórico + Prático |
+
