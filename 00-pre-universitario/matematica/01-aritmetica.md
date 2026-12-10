@@ -29,11 +29,7 @@ Consolidar o domínio das operações fundamentais e da representação numéric
 ---
 
 ## 📝 Anotações & Resumos
-- [01 - Valor Posicional, Arredondamento, Adição e Subtração](./anotacoes/01-valor-posicional-adicao-subtracao.md)
-- [02 - Multiplicação, Divisão e Restos](./anotacoes/02-multiplicacao-divisao-restos.md)
-- [03 - Fatores, Múltiplos, Primos, MDC e MMC](./anotacoes/03-fatores-multiplos-primos-mdc-mmc.md)
-- [04 - Frações, Decimais e Operações](./anotacoes/04-fracoes-decimais-operacoes.md)
-- [05 - Razões, Porcentagens e Potências Iniciais](./anotacoes/05-razoes-porcentagens-potencias.md)
+
 
 ---
 
