@@ -37,6 +37,7 @@ Dominar os fundamentos da Ciência da Computação e a arte da programação por
 ---
 
 ## 📝 Anotações & Resumos
+- [Anotações livro A Ciência da Computação: Uma Visão Abrangente* — J. Glenn Brookshear](./anotacoes/livroComputacao.md)
 - [Week 00 - Pensamento Computacional, Binário e Scratch](./anotacoes/week-00-scratch.md)
 - [Week 01 - Introdução à Linguagem C](./anotacoes/week-01-c.md)
 - [Week 02 - Arrays, Strings e Compilação](./anotacoes/week-02-arrays.md)
