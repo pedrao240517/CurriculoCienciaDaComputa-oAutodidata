@@ -96,38 +96,30 @@ Grade curricular personalizada estruturada em **Ciclos e Etapas** (baseada nos c
 
 ---
 
-## 3º Ciclo (Ciclo Avançado — Especialização e Aprofundamento)
 
-### 7ª e 8ª Etapas
 
-| Etapa | Disciplina  | Pré-requisitos | Página da Matéria (Docs) | Resultado Final |
-| :--- | :--- | :--- | :--- | :--- |
-| 7-8 | Programação Avançada | Compiladores, Análise de Algoritmos | [📄 Acessar Matéria](./03-ciclo-avancado/01-programacao-avancada/README.md) | `Pendente` |
-| 7-8 | Sistemas Avançados | Sistemas Distribuídos | [📄 Acessar Matéria](./03-ciclo-avancado/02-sistemas-avancados/README.md) | `Pendente` |
-| 7-8 | Teoria Avançada | Teoria da Computação | [📄 Acessar Matéria](./03-ciclo-avancado/03-teoria-avancada/README.md) | `Pendente` |
-| 7-8 | Segurança Avançada da Informação | Redes de Computadores, Sistemas Operacionais, Mat. Discreta | [📄 Acessar Matéria](./03-ciclo-avancado/04-seguranca-avancada/README.md) | `Pendente` |
-| 7-8 | Matemática Avançada | Cálculo III, Álgebra Linear I, Probabilidade | [📄 Acessar Matéria](./03-ciclo-avancado/05-matematica-avancada/README.md) | `Pendente` |
+## 3º Ciclo — Projeto Final (TCC do Curso)
 
----
-
-## 4º Ciclo — Projeto Final (TCC do Curso)
-
-### 9ª e 10ª Etapas — Trilhas Eletivas de Especialização
+### Trilhas Eletivas de Especialização
 
 Escolha uma ou mais trilhas abaixo para desenvolver projetos de aprofundamento e o **Trabalho de Conclusão de Curso (TCC)**:
 
-| Etapa | Opção de Trilha / Especialização | Pré-requisitos Principais | Página da Trilha (Docs) | Resultado Final |
-| :--- | :--- | :--- | :--- | :--- |
-| 9-10 | Desenvolvimento Fullstack | Eng. de Software, Banco de Dados, Redes | [📄 Acessar Trilha](./04-projeto-final/trilhas/01-desenvolvimento-fullstack/README.md) | `Opcional` |
-| 9-10 | Robótica Moderna | IA, Cálculo III, Álgebra Linear I, Física | [📄 Acessar Trilha](./04-projeto-final/trilhas/02-robotica-moderna/README.md) | `Opcional` |
-| 9-10 | Mineração de Dados | Banco de Dados, Probabilidade, IA | [📄 Acessar Trilha](./04-projeto-final/trilhas/03-mineracao-dados/README.md) | `Opcional` |
-| 9-10 | Big Data | Sistemas Distribuídos, Banco de Dados | [📄 Acessar Trilha](./04-projeto-final/trilhas/04-big-data/README.md) | `Opcional` |
-| 9-10 | Internet das Coisas (IoT) | Arquitetura de Computadores, Redes, Sist. Operacionais | [📄 Acessar Trilha](./04-projeto-final/trilhas/05-iot/README.md) | `Opcional` |
-| 9-10 | Computação em Nuvem | Sistemas Distribuídos, Redes, Sist. Operacionais | [📄 Acessar Trilha](./04-projeto-final/trilhas/06-computacao-nuvem/README.md) | `Opcional` |
-| 9-10 | Ciência de Dados | Probabilidade e Estatística, Deep Learning, Banco de Dados | [📄 Acessar Trilha](./04-projeto-final/trilhas/07-ciencia-dados/README.md) | `Opcional` |
-| 9-10 | Programação Funcional em Scala | Programação Funcional em Haskell, Sistemas Distribuídos | [📄 Acessar Trilha](./04-projeto-final/trilhas/08-programacao-funcional-scala/README.md) | `Opcional` |
-| 9-10 | Desenvolvimento de Jogos | Computação Gráfica, Física, Lab. de POO, IA | [📄 Acessar Trilha](./04-projeto-final/trilhas/09-desenvolvimento-jogos/README.md) | `Opcional` |
-
+| Opção de Trilha / Especialização | Pré-requisitos Principais | Página da Trilha (Docs) | Resultado Final |
+| :--- | :--- | :--- | :--- |
+| Programação Avançada | Compiladores, Análise de Algoritmos | [📄 Acessar Matéria](./03-ciclo-avancado/01-programacao-avancada/README.md) | `Pendente` |
+| Sistemas Avançados | Sistemas Distribuídos | [📄 Acessar Matéria](./03-ciclo-avancado/02-sistemas-avancados/README.md) | `Pendente` |
+| Teoria Avançada | Teoria da Computação | [📄 Acessar Matéria](./03-ciclo-avancado/03-teoria-avancada/README.md) | `Pendente` |
+| Segurança Avançada da Informação | Redes de Computadores, Sistemas Operacionais, Mat. Discreta | [📄 Acessar Matéria](./03-ciclo-avancado/04-seguranca-avancada/README.md) | `Pendente` |
+| Matemática Avançada | Cálculo III, Álgebra Linear I, Probabilidade | [📄 Acessar Matéria](./03-ciclo-avancado/05-matematica-avancada/README.md) | `Pendente` |
+| Desenvolvimento Fullstack | Eng. de Software, Banco de Dados, Redes | [📄 Acessar Trilha](./04-projeto-final/trilhas/01-desenvolvimento-fullstack/README.md) | `Opcional` |
+| Robótica Moderna | IA, Cálculo III, Álgebra Linear I, Física | [📄 Acessar Trilha](./04-projeto-final/trilhas/02-robotica-moderna/README.md) | `Opcional` |
+| Mineração de Dados | Banco de Dados, Probabilidade, IA | [📄 Acessar Trilha](./04-projeto-final/trilhas/03-mineracao-dados/README.md) | `Opcional` |
+| Big Data | Sistemas Distribuídos, Banco de Dados | [📄 Acessar Trilha](./04-projeto-final/trilhas/04-big-data/README.md) | `Opcional` |
+| Internet das Coisas (IoT) | Arquitetura de Computadores, Redes, Sist. Operacionais | [📄 Acessar Trilha](./04-projeto-final/trilhas/05-iot/README.md) | `Opcional` |
+| Computação em Nuvem | Sistemas Distribuídos, Redes, Sist. Operacionais | [📄 Acessar Trilha](./04-projeto-final/trilhas/06-computacao-nuvem/README.md) | `Opcional` |
+| Ciência de Dados | Probabilidade e Estatística, Deep Learning, Banco de Dados | [📄 Acessar Trilha](./04-projeto-final/trilhas/07-ciencia-dados/README.md) | `Opcional` |
+| Programação Funcional em Scala | Programação Funcional em Haskell, Sistemas Distribuídos | [📄 Acessar Trilha](./04-projeto-final/trilhas/08-programacao-funcional-scala/README.md) | `Opcional` |
+| Desenvolvimento de Jogos | Computação Gráfica, Física, Lab. de POO, IA | [📄 Acessar Trilha](./04-projeto-final/trilhas/09-desenvolvimento-jogos/README.md) | `Opcional` |
 ### Entrega Final
 
 | Etapa | Trabalho | Pré-requisitos | Página do TCC (Docs) | Resultado Final |
