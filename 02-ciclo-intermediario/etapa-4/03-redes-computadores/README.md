@@ -2,7 +2,6 @@
 
 - **Ciclo:** 2º Ciclo — Ciclo Profissionalizante (Fundamentos e Engenharia de Software)
 - **Etapa:** Etapa 2
-- **Pré-requisitos:** Sistemas Operacionais e Arquitetura de Computadores
 - **Referência Oficial:** [Redes de Computadores — Prof. Fabricio Breve (YouTube)](http://www.youtube.com/playlist?list=PLvHXLbw-JSPfKp65psX5C9tyNLHHC4uoR)
 - **Status:** ⬜ Não iniciada 
 - **Nota / Resultado Final:** `-`
