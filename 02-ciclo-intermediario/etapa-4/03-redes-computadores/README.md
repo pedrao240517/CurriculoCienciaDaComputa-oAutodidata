@@ -23,7 +23,7 @@ Compreender a arquitetura, os protocolos e o funcionamento de redes de computado
 
 ## 📚 Leituras & Aulas Recomendadas
 - [ ] **Playlist de Referência:** [Redes de Computadores — Prof. Fabricio Breve (YouTube)](http://www.youtube.com/playlist?list=PLvHXLbw-JSPfKp65psX5C9tyNLHHC4uoR)
-- [ ] **Leitura Complementar 1:** *Redes de Computadores e a Internet: Uma Abordagem Top-Down* — James F. Kurose & Keith W. Ross *(Pearson)*
+- [ ] **Leitura Complementar 1:** *[Redes de Computadores e a Internet: Uma Abordagem Top-Down* — James F. Kurose & Keith W. Ross *(Pearson)](./anotacoes/redeslivro1.md)*
 - [ ] **Leitura Complementar 2:** *Redes de Computadores* — Andrew S. Tanenbaum, Nick Feamster & David J. Wetherall *(Pearson)*
 - [ ] **Leitura Complementar 3:** *Comunicação de Dados e Redes de Computadores* — Behrouz A. Forouzan *(McGraw-Hill)*
 
