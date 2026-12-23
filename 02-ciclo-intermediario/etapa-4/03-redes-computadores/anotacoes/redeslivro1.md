@@ -137,7 +137,100 @@ Após a explicação de quais são as redes de acesso entre os ISPs e as redes l
 
 O acesso à LAN sem fio é baseado na tecnologia IEEE 802.11(norma técnica criada pelo Institute of Electrical and Electronics Engineers para garantir interoperabilidade, segurança e desempenho em engenharia elétrica, computação e telecomunicaçõe) e com isso o wifi está presente em todo lugar com uma taxa de trasmissão compartilhada de 100Mbits/s. Já a Ethernet: é uma família de tecnologias e padrões de rede (padronizada como IEEE 802.3) que inclui regras de protocolo, mas também especificações físicas de hardware.
 
+obs: DSL e Ethernet usam cabos de cobre 
+
 ### 1.2.2 Meios Físicos
+
+O meio físico das redes consiste na essência do ser ou seja a substãncia física de trasmissor-receptor de um hospedeiro para outro. Esses meios são dívididos em 2 tipos, **meios guiados e meios não guiados**
+
+meio guiado: ondas  passa por um meio sólido, seja fibra ótica, fios de cobre  ou cabo coxial e etc (mais custos com mão de obra que com material)
+
+meios não guiados: ondas se propagam pela atmosfera e no espaço como uma LAN sem fio ou um canal digital de satélite.
+
+#### Par de fios de cobre trançado
+
+Mais barato é mais usado tem 1 ml de espessura enrolado em espiral(são traçados pra reduzir interferência elétrica de pares semelhantes próximos).
+
+ O par trançado sem blindagem (UTP, do inglês unshielded t•visted pair) costuma ser usado em redes de computadores de edifícios, isto é, em LANs. suas taxas de transmissão dependem da bitola do fio e da distãncia entre tramissor e receptor .
+
+ #### Cabo coaxial 
+
+ São dois condutores de cobre porém concêntricos e não paralelos e com isso ter mais isolamento e blindagem alçando taxas altas de transmissão e além disso pode ser usado como **meio compartilhado guiado**
+
+ #### Fibras óticas
+
+ Um cabo de fibra que tranmiste os dados por pulsos de luz com cada pulso representando um bit e com isso pode ter taxas de transmissões muito altas, além de ser imune a interferência eletromagnética e pouca mudança de sinal o que faz ser a melhor pra transmissão guiada de longo alcançe especialmente cabos submarinos. Seus padrões usados hoje incluem  ITU-T G.652D/G.657 e OM3/OM4/OM5.
+
+
+#### Canais de rádios terrestres
+
+Carregam ondas eletromanéticas e não precisa de cabos físicos e percorre longas distãncias , porém condições de ambiente e objetos no caminho pode influencias na sua trasmissão.
+
+Os canais podem ser classificados em três grupos: 
+
+1) curtas distãncias(1 a 2m) - fones , mouse e teclados sem fio
+
+2) pequno alcance(10 a centenas de metros) - lan sem fio
+
+3) longo alcance(dezenas de quilômetros) - celular , rádio 
+
+
+#### Canais de rádio por satélite
+
+Um satélite de comunicação liga dois ou nlais transmissores-receptores de micro-ondas
+baseados na Terra, denon1inados estações terrestres. Existem dois tipos de sátelites usados hoje: os **satélites geoestacionários e satélites de órbita baixa (LEO, do inglês low-eartlr orbiting).**
+
+Os geostacionários ficam de modo permanente sobre o mesmo lugar da terra e fica uns 36 mil quilômetro acima da superfice terrestre.Essa distãncia causa um pequeno atraso da propagação do sinal.
+
+Os sátelites LEO ficam mais próximos e não ficam no mesmo lugar sempre, eles giram ao redor da terra.
+
+## 1.3  O núcleo da Rede
+
+O núcleo da rede consiste nos nó de comutação de nos enlaces de comunicação 
+
+### 1.3.1 Comutação de pacotes
+
+A estrutura básica de comunicação é o hospedeiro troca mensagem com outro no envio ele é mandando em pacotes de dados que contém conjuntos de bytes  e esses pacotes passam pelos enlaces de comunicação e chegam aos comutadores que podem ser roteadores e swicthes os dois principais.
+
+#### Trasmissão armazena-e-reenvia
+
+A maioria dos nós de comutação de pacotes usam a Trasmissão armazena-e-reenvia na entrada dos enlaces. Ou seja o nó de comutação deve primeiro receber o pacote inteiro antes de poder começar o primeiro bit para o enlace de sáida
+
+![alt text](image-7.png)
+
+* **Origem → Roteador:** leva **$L/R$** segundos.
+* **Roteador → Destino:** leva mais **$L/R$** segundos.
+* **Atraso total:** **$2L/R$** (seria apenas $L/R$ se os bits fossem reenviados em tempo real, mas o roteador precisa armazenar e processar o pacote completo).
+
+a fórmula do atraso de transmissão fim a fim numa rede com vários enlaces:
+
+![alt text](image-8.png)
+
+
+#### atrasos de fila e perda de pacote
+
+Os nós de comutação são ligados a vários enlaces pra cada um ele tem um buffer de sáida(fila de saída) que armazena os pacotes a serem enviados pelo roteador, se um pacote for recebido pelo nó de comutação mas o buffer de sáida de seu enlace tivever outros pacotes ele tem que esperar o envio desses outros pacotes o que causa **atrasos de fila**, como o espaço do bunner é finito se um pacote encontra um buffer cheio pode ocorrer **perda de pacote** seja por descarte desse que está chegando ou um que está na fila.
+
+![alt text](image-9.png)
+
+
+#### Tabelas de repasse e protocolos de roteamento
+
+Como o roteador sabe pra qual enlace deve conduzir o pacote? existem várias formas em diferentes redes, mostraremos como acontece na internet.
+
+Todo sistema final tem um IP, cada roteador tem um **tabela de repasse** no qual mapeia o destino de um pacote ao enlace (interface) de saída por onde ele deve seguir no caso os roteadores não tem o endereço eles tem parte dele, assim como um motorista que quer chegar a um lugar que não conhece e inves de usar um mapa ele para pra perguntar pra casa pessoa de um cidade da rota como chegar ao destino até final. Pra montar essas tabelas a internet utiliza de diversos **protocolos de roteamento** especiais que configuram automativamene essas tabelas.
+
+### 1.3.2 Comutação de circuitos
+
+A duas abordagem de tranmissão de dados atraves de uma rede de enlaces e nós de comutação: **comutação de pacotes e comutação de circuitos**.
+
+A comutação de pacotes foi tratada anteriormente e não reserva seus recursos o que pode causar problemas como atrasos de fila e perda de pacote  já a comutação por circuitos ocorre por demanda ou seja é resevada uma quantidade x de recursos para um determinada conexão como em uma ligação telefonica, essa conexão é chamada de **circuito**. 
+
+![alt text](image-10.png)
+
+a comunicação de hospedeiros é denominada **conexão fim a fim**
+
+#### Multiplexão em redes de comutação de circuitos 
 
 
 
