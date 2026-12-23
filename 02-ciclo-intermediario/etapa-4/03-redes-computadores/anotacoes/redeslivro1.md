@@ -232,12 +232,43 @@ a comunicação de hospedeiros é denominada **conexão fim a fim**
 
 #### Multiplexão em redes de comutação de circuitos 
 
+A Multiplexação (ou multiplexação) é uma técnica de telecomunicações e redes que combina dois ou mais sinais ou fluxos de dados em um único meio de transmissão, ou seja o circuito recebe uma enlace pra trasnmitir entre os dois hospedeiros. Existem dois tipos:
+
+**FDM, do inglês frequency-division multiplexing  - multiplexação por divisão de frequência**  onde o espectro de frequência é compartilhado entre as conexões estabelicidas atráves desse enlace. Ou seja o enlace reserva uma **banda de frequencia**(intervalo delimitado do espectro eletromagnético (medido em Hz, kHz, MHz ou GHz) reservado para um tipo de transmissão sem fio) para cada a conexão durante o período da ligação, sua capacidade máxima de transmissão de dados de um conexão por um tempo pe chamado de **largura de banda**  
+
+**TDM, do inglês time-division multiplexing  - multiplexação por divisão de tempo** o tempo é divido em quadros de duração fixa(ex 10s divido em 5 quadros de 2s) e cada quatro é divido em um número fixo de compartimentos(slots)(ex cada quatro tem 4 compartimentos ). quando uma conexão é criada a rede reserva um compartimento específico em cada quadro só pra ela (ex sempre o compartimento 2 ). Como os quadros passam um atrás do outro a conexão envia seus dados repetidamente - um pedaço no quadro 1, outro no quadro 2, outro no quadro 3 e assim por diante sempre com o mesmo slot e — sem disputar espaço com outras conexões no seu turno.
+
+![alt text](image-11.png)
+
+O maior problema da comutação de circuitos e o tempo ocioso durantes **períodos de silêncio** ex um dos participantes da ligação para de falar os recursos não podem ser usados por outras conexões. Além disso uma rede de comutação de circuitos tem tempo de ativação maior que uma rede de comutação de pacotes e funciona melhor com inúmeras conexões(circuitos).
+
+#### Comutação de pacotes versus comutação de circuitos 
+
+|Comutação de pacotes |Comutação de circuitos|
+| --- | --- |
+|não adequada pra serviços em tempo real|adquada pra serviços real (ex:telefone)|
+|compartilhamento de banda adqueada |compartilhamento de banda inadequada|
+|implementação facilitada|implementação complexa|
+
+No geral a comutação de pacote é mais eficiênte é mais usada na maioria dos casos.
 
 
+### 1.3.3 Uma rede de redes 
+
+Para entender a estrura de redes que funciona a internet hoje vamos colocar de forma incremental ou seja vamos adicionar a estrutura de rede formas mais melhoradas de distribuição entre os ISP que fique bom para todos de maneira principalmente econômica e viável.
+
+- Estrutura de rede 1 
+
+todos os ISPs de acesso único se conecta a um único ISP de trânsito global, nesse caso o ISP global é considerado **provedor** e os ISPs de acesso único o **cliente**
 
 
+![alt text](image-12.png)
 
+- Estrutura de rede 2 
 
+Vendo a lucratividade do modelo surgiriam outros ISP de trãnsito global que tem que se conectar entre si pois os ISP de acesso único podem escolher qual deles pagar uma conexão.
+
+![alt text](image-13.png)
 
 
 
